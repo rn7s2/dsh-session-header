@@ -1,0 +1,6 @@
+# This bundle adds one Host plugin: it mirrors the Harness session UUID into
+# the x-claude-code-session-id header of every pi-ai inference request, so an
+# upstream gateway can group a conversation instead of guessing per call.
+- insert:
+    - id: session-header
+      name: 'dsh-session-header'
