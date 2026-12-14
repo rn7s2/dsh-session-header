@@ -3,6 +3,8 @@
 Sends the Harness **session UUID** upstream as `x-claude-code-session-id` on
 every pi-ai inference call.
 
+Requires DeepSeek Harness **0.3.0-rc.2+** (below 0.4.0).
+
 ## Why
 
 An upstream gateway can group a conversation's requests only when something
